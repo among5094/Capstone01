@@ -8,9 +8,7 @@
 
 # 📺 실행화면
 <br>
-<p align="center">
-  <img src="[이미지URL](https://github.com/among5094/Capstone01/issues/1#issue-2471535983)">
-</p>
+[이미지URL](https://github.com/among5094/Capstone01/issues/1#issue-2471535983)
 <br>
 
 # 👩🏻‍💻 팀 구성 및 역할 분담
