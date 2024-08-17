@@ -8,7 +8,7 @@
 
 # 📺 실행화면
 <br>
-[이미지URL](https://github.com/among5094/Capstone01/issues/1#issue-2471535983)
+[캡스톤_실행영상_압축버전](https://github.com/among5094/Capstone01/issues/1#issue-2471535983)
 <br>
 
 # 👩🏻‍💻 팀 구성 및 역할 분담
