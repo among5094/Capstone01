@@ -9,7 +9,7 @@
 # 📺 실행화면
 <br>
 <p align="center">
-  <img src="이미지URL">
+  <img src="[이미지URL](https://github.com/among5094/Capstone01/issues/1#issue-2471535983)">
 </p>
 <br>
 
