@@ -47,21 +47,8 @@
 - 탐지 신뢰도가 기준에 미치지 못할 경우 다른 사진 선택 안내
 <br>
 
-## 📸 Application Screenshots
+## 🎬 Application Demo
 
-![WithPet 실행 화면](./docs/images/app_screens.png)
-
-### AI Object Detection
-
-![객체 탐지 결과](./docs/images/detection_feedback.png)
-
-사용자가 갤러리에서 사진을 선택하면 Android 앱에 내장된 AI 모델이 해당 이미지를 분석합니다.
-
-반려동물이 탐지되면 해당 동물의 종류를 안내하고, 탐지 신뢰도가 기준에 미치지 못하면 다른 사진을 선택하도록 안내합니다.
-
----
-
-## 🎬 Demo Video
 
 ### 1. WithPet 애플리케이션 전체 실행 영상
 
@@ -71,9 +58,12 @@
 [▶️ WithPet 애플리케이션 실행 영상]
 (https://github.com/among5094/Capstone01/issues/1#issue-2471535983)
 
-
+<br><br>
+  
 ### 2. 회원가입 및 로그인
 
+
+<img width="220" alt="WithPet_Login" src="https://github.com/user-attachments/assets/7ca3cef3-4178-406d-8a4d-7aeb6d3f3819" />
 <img width="220" alt="KakaoTalk_20240612_173135436" src="https://github.com/user-attachments/assets/d4264341-04d1-4854-aff5-9a11d10337c9" />
 <img width="220" alt="KakaoTalk_20240612_173135436_01" src="https://github.com/user-attachments/assets/a9f74c0e-c2c5-4939-8957-fc9b102f9721" />
 <br>
@@ -81,17 +71,32 @@
 <img width="220" alt="KakaoTalk_20240612_173135436_03" src="https://github.com/user-attachments/assets/d49a045f-124a-4ac8-858d-15f17823045b" />
 <img width="220" alt="KakaoTalk_20240612_173135436_04" src="https://github.com/user-attachments/assets/bd06c38a-2be3-4861-bab8-f71e800b238f" />
 
+<br><br>
 
+### 3. Firebase 연동
 
-### 3. 게시물 업로드 및 Firebase 연동
+- 회원가입 후 DB저장된 모습
+  [▶️ 회원가입 후 DB 저장 영상](https://github.com/user-attachments/assets/f6b4f475-45ef-4e72-a595-6ad29a24c92f)
 
-- https://github.com/user-attachments/assets/74195c01-3443-4315-9ed4-34f367359f3a
+- 게시물 업로드 후 DB에 저장된 모습
+  [▶️ 게시물 업로드 후 DB 저장 영상](https://github.com/user-attachments/assets/c0b949c7-a0df-481a-a56c-9d685c654f49)
 
+<br><br>
 
+### 4. AI 기반 반려동물 객체 탐지
 
+<img width="220" alt="KakaoTalk_20240612_173135436_06" src="https://github.com/user-attachments/assets/43039613-653c-4d42-8d04-f7dce9a61495" />
+<img width="220" alt="KakaoTalk_20240612_173135436_07" src="https://github.com/user-attachments/assets/faa68dab-7b76-440f-8c17-ed8d52230ec7" />
+<img width="220" alt="KakaoTalk_20240612_173135436_08" src="https://github.com/user-attachments/assets/89886dc0-a34a-42d4-aee1-f7ae2cc2205e" />
+
+<br><br>
+
+### 5. 사용자 프로필
+<img width="220" alt="KakaoTalk_20240612_173135436_05" src="https://github.com/user-attachments/assets/678624fb-a2c4-429e-ba5a-c4371c3ab756" />
+
+<br><br>
 
 ---
-
 
 ## 👩🏻‍💻 팀 구성 및 역할 분담
 
