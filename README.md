@@ -82,17 +82,11 @@
 <img width="220" alt="KakaoTalk_20240612_173135436_04" src="https://github.com/user-attachments/assets/bd06c38a-2be3-4861-bab8-f71e800b238f" />
 
 
-- 회원가입 완료 후 사용자 정보와 반려동물 정보가
-Firebase Realtime Database에 저장되는 과정을 확인할 수 있습니다.
-
-
-
-
 
 ### 3. 게시물 업로드 및 Firebase 연동
 
-- 게시물을 작성하고 선택한 이미지가 Firebase Storage에 저장되는
-과정을 확인할 수 있습니다.
+- https://github.com/user-attachments/assets/74195c01-3443-4315-9ed4-34f367359f3a
+
 
 
 
