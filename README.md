@@ -92,7 +92,7 @@
 <br><br>
 
 ### 5. 사용자 프로필
-<img width="220" alt="KakaoTalk_20240612_173135436_05" src="https://github.com/user-attachments/assets/678624fb-a2c4-429e-ba5a-c4371c3ab756" />
+<img width="200" alt="KakaoTalk_20240612_173135436_05" src="https://github.com/user-attachments/assets/678624fb-a2c4-429e-ba5a-c4371c3ab756" />
 
 <br><br>
 
